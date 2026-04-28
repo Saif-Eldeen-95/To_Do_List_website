@@ -1,0 +1,57 @@
+h1{
+    text-align: center;
+    color: blue;
+}
+.header {
+    display: flex;
+    justify-content: center;
+}
+.header input{
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 7px;
+}
+#add-btn{
+    background-color: blue;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    margin-left: 5px;
+    padding: 7px 10px;
+    cursor: pointer;
+}
+#del-btn{
+    background-color: red;
+    color: white;
+    border-radius: 5px;
+    border: 1px solid white;
+    margin-right: 10px;
+    cursor: pointer;
+    justify-self: end;
+}
+#edit-btn{
+    background-color: orange;
+    color: white;
+    border-radius: 5px;
+    border: 1px solid white;
+    margin-left: 5px;
+    cursor: pointer;
+}
+#tasklist{
+    margin-top: 20px;
+    width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    list-style: none;
+}
+.task-item{
+    background-color: rgb(193, 193, 251);
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 5px;
+    display: flex;   
+}
+.buttons{
+    margin-left: auto;
+}
